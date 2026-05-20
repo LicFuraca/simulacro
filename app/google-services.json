@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711623283051",
+    "project_id": "parcialtp3-3c4be",
+    "storage_bucket": "parcialtp3-3c4be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711623283051:android:d73c51044ad9b5c0627c2e",
+        "android_client_info": {
+          "package_name": "com.example.simulacro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFQvFT_k1ipYq5cM5Kn5UpgvJ4BQPuD9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
